@@ -1,1 +1,1 @@
-Wel[Join us!](http://www.nursing-token.com)come to the Nursing-Token wiki!
+[Join us!](http://www.nursing-token.com) Welcome to the Nursing-Token wiki!
